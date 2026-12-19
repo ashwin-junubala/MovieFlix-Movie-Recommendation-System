@@ -1,0 +1,494 @@
+
+/* =========================================
+   MOVIEFLIX CINEMATIC LOGIN UPGRADE
+========================================= */
+
+/* Cinematic background */
+
+.stApp {
+    background:
+        radial-gradient(
+            ellipse at 50% 5%,
+            rgba(245, 189, 69, 0.16),
+            transparent 38%
+        ),
+        radial-gradient(
+            ellipse at 10% 90%,
+            rgba(35, 70, 130, 0.20),
+            transparent 40%
+        ),
+        linear-gradient(
+            135deg,
+            #050711,
+            #10182a 55%,
+            #080b14
+        ) !important;
+
+    background-attachment: fixed !important;
+}
+
+/* Login card */
+
+.st-key-auth-shell {
+    max-width: 560px !important;
+    margin: 45px auto !important;
+    padding: 38px !important;
+
+    background: rgba(17, 24, 39, 0.88) !important;
+
+    border: 1px solid rgba(245, 189, 69, 0.35) !important;
+    border-radius: 24px !important;
+
+    box-shadow:
+        0 25px 80px rgba(0, 0, 0, 0.65),
+        0 0 35px rgba(245, 189, 69, 0.10) !important;
+
+    backdrop-filter: blur(15px);
+}
+
+/* MovieFlix logo */
+
+.brand-icon {
+    font-size: 68px !important;
+    margin-bottom: 12px !important;
+
+    filter:
+        drop-shadow(0 0 15px rgba(245, 189, 69, 0.65));
+}
+
+.brand-name {
+    font-size: 44px !important;
+    font-weight: 900 !important;
+    letter-spacing: 7px !important;
+    color: #ffffff !important;
+}
+
+.brand-name span {
+    color: #f5bd45 !important;
+}
+
+.brand-tagline {
+    letter-spacing: 5px !important;
+    color: #f5bd45 !important;
+    font-size: 10px !important;
+    margin-top: 12px !important;
+}
+
+/* Welcome heading */
+
+.auth-welcome {
+    font-size: 28px !important;
+    font-weight: 800 !important;
+    color: white !important;
+    margin-top: 25px !important;
+}
+
+.auth-description {
+    color: #aab5c8 !important;
+    font-size: 13px !important;
+    margin-bottom: 28px !important;
+}
+
+/* Login form */
+
+.st-key-auth-shell [data-testid="stForm"] {
+    background: rgba(5, 10, 22, 0.65) !important;
+
+    border: 1px solid rgba(255, 255, 255, 0.10) !important;
+    border-radius: 17px !important;
+
+    padding: 25px !important;
+}
+
+/* Input fields */
+
+.st-key-auth-shell input {
+    background: #101a2c !important;
+    color: white !important;
+
+    border: 1px solid #39465d !important;
+    border-radius: 10px !important;
+
+    min-height: 48px !important;
+}
+
+.st-key-auth-shell input:focus {
+    border: 1px solid #f5bd45 !important;
+
+    box-shadow:
+        0 0 0 3px rgba(245, 189, 69, 0.12) !important;
+}
+
+/* Buttons */
+
+.st-key-auth-shell [data-testid="stFormSubmitButton"] button {
+    background: linear-gradient(
+        110deg,
+        #d99a24,
+        #ffdc82
+    ) !important;
+
+    color: #15100a !important;
+
+    border: none !important;
+    border-radius: 11px !important;
+
+    min-height: 50px !important;
+
+    font-size: 14px !important;
+    font-weight: 900 !important;
+    letter-spacing: 1.5px !important;
+
+    transition: all 0.25s ease !important;
+}
+
+.st-key-auth-shell [data-testid="stFormSubmitButton"] button:hover {
+    transform: translateY(-3px) !important;
+
+    box-shadow:
+        0 10px 25px rgba(245, 189, 69, 0.30) !important;
+}
+
+/* Tabs */
+
+.st-key-auth-shell [data-testid="stTabs"] button[role="tab"] {
+    font-size: 14px !important;
+    font-weight: 800 !important;
+    padding: 16px 8px !important;
+}
+
+.st-key-auth-shell [data-testid="stTabs"] button[role="tab"][aria-selected="true"] {
+    color: #f5bd45 !important;
+    border-bottom: 3px solid #f5bd45 !important;
+}
+
+/* Footer */
+
+.auth-footer {
+    color: #8792a5 !important;
+    letter-spacing: 2px !important;
+    font-size: 9px !important;
+    margin-top: 35px !important;
+}
+
+/* Mobile support */
+
+@media (max-width: 700px) {
+
+    .st-key-auth-shell {
+        margin: 15px auto !important;
+        padding: 22px 15px !important;
+    }
+
+    .brand-name {
+        font-size: 32px !important;
+        letter-spacing: 4px !important;
+    }
+
+    .auth-welcome {
+        font-size: 23px !important;
+    }
+}
+
+/* =========================================
+   MOVIEFLIX HOMEPAGE - CINEMATIC DESIGN
+========================================= */
+
+/* Main page */
+
+.stApp {
+    background:
+        radial-gradient(
+            circle at 15% 5%,
+            rgba(245, 189, 69, 0.09),
+            transparent 30%
+        ),
+        linear-gradient(
+            135deg,
+            #080b14,
+            #10192a,
+            #080b14
+        ) !important;
+}
+
+/* Main header */
+
+.main-title {
+    font-size: 42px !important;
+    font-weight: 900 !important;
+    letter-spacing: 4px !important;
+    color: #ffffff !important;
+    text-shadow: 0 0 20px rgba(245, 189, 69, 0.15);
+}
+
+.main-title span {
+    color: #f5bd45 !important;
+}
+
+.subtitle {
+    color: #aab5c8 !important;
+    font-size: 14px !important;
+    letter-spacing: 0.5px;
+}
+
+/* User welcome */
+
+.user-welcome {
+    background: rgba(245, 189, 69, 0.08);
+    border: 1px solid rgba(245, 189, 69, 0.25);
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center !important;
+}
+
+/* Section headings */
+
+h1, h2, h3 {
+    color: #ffffff !important;
+    font-weight: 800 !important;
+}
+
+h2 {
+    border-left: 4px solid #f5bd45;
+    padding-left: 12px;
+}
+
+/* Search input */
+
+.stTextInput input {
+    background: #121d30 !important;
+    border: 1px solid #39465d !important;
+    border-radius: 12px !important;
+    color: white !important;
+    min-height: 48px !important;
+}
+
+.stTextInput input:focus {
+    border: 1px solid #f5bd45 !important;
+    box-shadow: 0 0 0 3px rgba(245, 189, 69, 0.12) !important;
+}
+
+/* Movie selection */
+
+.stSelectbox div[data-baseweb="select"] {
+    background: #121d30 !important;
+    border: 1px solid #39465d !important;
+    border-radius: 10px !important;
+}
+
+.stSelectbox div,
+.stSelectbox span {
+    color: white !important;
+}
+
+/* Main action buttons */
+
+.stButton > button {
+    background: linear-gradient(
+        110deg,
+        #17243a,
+        #263752
+    ) !important;
+
+    border: 1px solid rgba(245, 189, 69, 0.45) !important;
+    border-radius: 10px !important;
+
+    color: #ffffff !important;
+    font-weight: 700 !important;
+
+    min-height: 43px;
+    transition: all 0.25s ease !important;
+}
+
+.stButton > button:hover {
+    background: linear-gradient(
+        110deg,
+        #d99a24,
+        #ffda78
+    ) !important;
+
+    color: #17120a !important;
+    border-color: #ffda78 !important;
+
+    transform: translateY(-2px);
+    box-shadow: 0 7px 20px rgba(245, 189, 69, 0.18);
+}
+
+/* Movie recommendation cards */
+
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background: linear-gradient(
+        145deg,
+        #172238,
+        #101827
+    ) !important;
+
+    border: 1px solid rgba(255, 255, 255, 0.10) !important;
+    border-radius: 15px !important;
+
+    padding: 10px !important;
+
+    transition: all 0.25s ease;
+}
+
+[data-testid="stVerticalBlockBorderWrapper"]:hover {
+    border-color: rgba(245, 189, 69, 0.65) !important;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Movie poster images */
+
+[data-testid="stImage"] img {
+    border-radius: 9px !important;
+    object-fit: cover;
+}
+
+/* Movie titles */
+
+[data-testid="stVerticalBlockBorderWrapper"] strong {
+    color: #ffda78 !important;
+    font-size: 14px;
+}
+
+/* Ratings and captions */
+
+[data-testid="stCaptionContainer"] {
+    color: #aab5c8 !important;
+}
+
+/* Movie overview expander */
+
+[data-testid="stExpander"] {
+    background: rgba(8, 13, 24, 0.7);
+    border: 1px solid rgba(245, 189, 69, 0.18);
+    border-radius: 10px;
+}
+
+/* Movie details section */
+
+[data-testid="stImage"] {
+    border-radius: 12px;
+}
+
+/* Watchlist section */
+
+[data-testid="stAlert"] {
+    border-radius: 12px !important;
+}
+
+/* Success messages */
+
+[data-testid="stAlert"][data-baseweb="notification"] {
+    border-radius: 10px;
+}
+
+/* Dividers */
+
+hr {
+    border-color: rgba(245, 189, 69, 0.18) !important;
+}
+
+/* Footer */
+
+.footer {
+    text-align: center;
+    color: #8490a5;
+    font-size: 12px;
+    padding: 22px;
+}
+
+/* Responsive design */
+
+@media (max-width: 700px) {
+
+    .main-title {
+        font-size: 30px !important;
+        letter-spacing: 2px !important;
+    }
+
+    .subtitle {
+        font-size: 12px !important;
+    }
+
+    [data-testid="stVerticalBlockBorderWrapper"] {
+        padding: 7px !important;
+    }
+}
+
+/* =========================================
+   FEATURED MOVIE BANNER
+========================================= */
+
+.st-key-featured-hero {
+    background:
+        radial-gradient(
+            circle at 85% 20%,
+            rgba(245, 189, 69, 0.20),
+            transparent 35%
+        ),
+        linear-gradient(
+            120deg,
+            #17243b,
+            #0c1322 70%
+        );
+
+    border: 1px solid rgba(245, 189, 69, 0.35);
+    border-radius: 20px;
+    padding: 28px 32px;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
+
+.st-key-featured-hero h1 {
+    color: #ffda78 !important;
+    font-size: 34px !important;
+    font-weight: 900 !important;
+}
+
+.st-key-featured-hero h3 {
+    color: #f5bd45 !important;
+    letter-spacing: 2px;
+}
+
+.st-key-featured-hero p {
+    color: #d1d5db;
+    line-height: 1.7;
+}
+
+.st-key-featured-hero [data-testid="stImage"] img {
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.st-key-featured-hero .stButton button {
+    background: linear-gradient(
+        110deg,
+        #d99a24,
+        #ffda78
+    ) !important;
+
+    color: #17120a !important;
+    border: none !important;
+    font-weight: 800 !important;
+}
+
+/* =========================================
+   TRENDING MOVIES
+========================================= */
+
+.stApp h2 {
+    color: #ffda78;
+}
+
+.stApp [data-testid="stImage"] img {
+    border-radius: 10px;
+}
+
+.stApp button {
+    border-radius: 8px;
+}
+
+
